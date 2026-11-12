@@ -1,0 +1,54 @@
+---
+import { Image } from "astro:assets";
+import type { Experience } from "../data/experiences";
+import { LuMapPin, LuCalendarDays, LuClock3, LuBraces } from "react-icons/lu";
+
+interface Props {
+  experience: Experience;
+}
+
+const { experience } = Astro.props;
+const headingId = `${experience.id}-heading`;
+const dateFormatter = new Intl.DateTimeFormat("en", {
+  month: "long",
+  year: "numeric",
+  timeZone: "UTC",
+});
+const formatDate = (date: string) => dateFormatter.format(new Date(`${date}-01T00:00:00Z`));
+---
+
+<article class="box-border flex w-full flex-row flex-nowrap items-center gap-5 rounded-xl border border-white/10 bg-white/[0.02] p-5 transition-colors hover:border-electric/30 hover:bg-white/[0.04] sm:gap-8 sm:p-7" aria-labelledby={headingId}>
+  <div class="w-[68px] flex-[0_0_68px] sm:w-[136px] sm:flex-[0_0_136px]">
+    <Image src={experience.logo} alt={`${experience.company} logo`} width={136} height={136} class="block h-auto w-full rounded-lg border border-white/10 object-contain" />
+  </div>
+  <div class="min-w-0 flex-1 py-1">
+    <h2 id={headingId} class="m-0 text-[26px] leading-[1.2] font-bold tracking-tight text-white">{experience.company}</h2>
+    <div class="mt-2 flex flex-wrap items-center gap-x-6 gap-y-2">
+      <h3 class="m-0 text-base leading-[1.4] font-medium text-gray-200 sm:text-lg">{experience.role}</h3>
+      <span class="my-0 mr-0 ml-3 inline-flex items-center gap-1 text-[13px] leading-[1.5] text-gray-400 sm:text-sm">
+        <LuClock3 size={16} className="shrink-0" aria-hidden="true" />
+        <span>{experience.employmentType}</span>
+      </span>
+    </div>
+    <div class="mt-2.5 flex flex-wrap items-center gap-x-6 gap-y-2">
+      <p class="m-0 inline-flex items-center gap-1 text-[13px] leading-[1.5] text-gray-400 sm:text-sm">
+        <LuCalendarDays size={16} className="shrink-0" aria-hidden="true" />
+        <span>
+          <time datetime={experience.startDate}>{formatDate(experience.startDate)}</time>
+          {" – "}
+          {experience.endDate ? <time datetime={experience.endDate}>{formatDate(experience.endDate)}</time> : "Present"}
+        </span>
+      </p>
+      <p class="my-0 mr-0 ml-3 inline-flex items-center gap-1 text-[13px] leading-[1.5] text-gray-400 sm:text-sm">
+        <LuMapPin size={16} className="shrink-0" aria-hidden="true" />
+        <span>{experience.location}</span>
+      </p>
+    </div>
+    {experience.highlights.map((highlight) => (
+    <p class="mt-2.5 mb-0 flex items-center gap-2 text-sm leading-[1.55] text-gray-300 sm:text-base">
+      <span class="inline-flex shrink-0 text-blue-400"><LuBraces size={20} aria-hidden="true" /></span>
+      <span>{highlight}</span>
+    </p>
+    ))}
+  </div>
+</article>

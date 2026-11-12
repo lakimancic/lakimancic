@@ -1,0 +1,80 @@
+Programming Languages
+C/C++ Programming
+
+Proficient in C/C++ with experience in memory management, data structures, object-oriented programming, STL, templates, networking, etc.
+JavaScript & TypeScript
+
+Full-stack development experience using vanilla JS and modern frameworks for both frontend and backend applications.
+C# & .NET
+
+ASP.NET backend, concurrent programming, WinForms, and comprehensive .NET framework knowledge.
+Python
+
+Proficient in mathematical computing, automation scripting, web scraping, data processing, and CTF exploit development.
+Rust
+
+Foundational knowledge with hands-on experience through puzzle solving and practical programming challenges.
+Databases & SQL
+
+Advanced query development including joins, subqueries, aggregations, and database optimization.
+Java
+
+Solid foundational knowledge with hands-on experience in Java Enterprise Edition components including JDBC and testing frameworks.
+Kotlin
+
+Basic proficiency with practical mobile development experience building Android apps with Jetpack Compose and Firebase backend.
+Theory & Concepts
+Data Structures & Algorithms
+
+Competitive programming experience with deep knowledge of complex algorithms, data structure implementation, and performance-oriented solutions.
+Computer Architecture
+
+Basic knowledge of computer systems including digital electronics, VHDL programming, processor design concepts, and memory hierarchy principles.
+Operating Systems
+
+Basic understanding of core concepts like CPU scheduling, memory management, disk management, with some familiarity of Linux kernel implementation.
+Parallel & Concurrent Programming
+
+Understanding of synchronization, SIMD/MIMD architectures, with basic familiarity in CUDA, MPI, OpenMP, and multithreading libraries across languages.
+Compilers & Interpreters
+
+Familiarity with lexing, parsing, semantic analysis, and debugging methodologies in compiler/interpreter design and development.
+Networking
+
+Understanding of OSI and TCP/IP models, network protocols, firewall configurations, and fundamental networking concepts.
+Cybersecurity
+Binary Exploitation
+
+Strong user-space exploitation skills with introductory familiarity in Linux kernel and V8 engine vulnerability research.
+Reverse Engineering
+
+Experienced with industry-standard tools including IDA Pro, Binary Ninja, and GDB for static/dynamic analysis and binary debugging.
+Digital Forensics
+
+Foundational skills in memory analysis, process examination, and network packet inspection for forensic purposes.
+Cryptography
+
+Introductory knowledge of modern cryptographic systems including both symmetric and asymmetric encryption algorithms.
+Web Security
+
+Theoretical knowledge of web application vulnerabilities with minimal hands-on security testing experience.
+Program Security
+
+Hands-on experience analyzing and exploiting vulnerabilities in diverse applications through CTF challenges and security competitions.
+Tools & Platforms
+Git - Version Control
+
+Proficient in version control workflows, collaborative development, pull requests, and repository management using Git and GitHub.
+Linux
+
+Primary operating system and development environment with advanced command-line proficiency and Bash scripting expertise for system automation.
+Docker Containerization
+
+Experience with containerization, image management, and deployment workflows using Docker for application development.
+Technical Writing
+
+Skilled in technical writing, research paper composition, and creating detailed documentation for projects and processes.
+Languages
+Serbian (native)
+
+English

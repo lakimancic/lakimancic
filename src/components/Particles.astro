@@ -1,0 +1,56 @@
+---
+interface Props {
+  theme?: "portfolio" | "blog";
+}
+
+const { theme = "portfolio" } = Astro.props;
+---
+
+<particle-background
+  class="absolute inset-0 overflow-hidden"
+  data-theme={theme}
+  aria-hidden="true"
+></particle-background>
+
+<script>
+  import { createParticles, type ParticleInstance } from "./dom-particles";
+
+  class ParticleBackground extends HTMLElement {
+    private particles?: ParticleInstance;
+
+    connectedCallback() {
+      if (this.particles) return;
+
+      this.particles = createParticles({
+        container: this,
+        density: 2,
+        size: { min: 1, max: 3 },
+        classes: this.dataset.theme === "blog"
+          ? [
+              "absolute rounded-full bg-white shadow-[0_0_8px_2px_rgba(245,158,11,0.8)]",
+              "absolute rounded-full bg-amber-500",
+            ]
+          : [
+              "absolute rounded-full bg-white shadow-[0_0_8px_2px_rgba(37,99,235,0.8)]",
+              "absolute rounded-full bg-electric",
+            ],
+        animation: {
+          duration: { min: 12000, max: 24000 },
+          translate: { min: -300, max: 300 },
+          scale: { min: 0.8, max: 1.3 },
+          opacity: { min: 0.3, max: 0.9 },
+          delay: { min: 0, max: 0 },
+        },
+      });
+    }
+
+    disconnectedCallback() {
+      this.particles?.destroy();
+      this.particles = undefined;
+    }
+  }
+
+  if (!customElements.get("particle-background")) {
+    customElements.define("particle-background", ParticleBackground);
+  }
+</script>

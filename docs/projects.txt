@@ -1,0 +1,30 @@
+images = [
+    assets/projects/cyberion/pic01.png
+    assets/projects/cyberion/pic02.png
+    assets/projects/cyberion/pic03.png
+    assets/projects/cyberion/pic04.png
+    assets/projects/cyberion/pic05.png
+    assets/projects/cyberion/pic06.png
+    assets/projects/cyberion/pic07.png
+    assets/projects/cyberion/pic08.png
+    assets/projects/cyberion/pic09.png
+    assets/projects/cyberion/pic10.png
+]
+title = CyberionAcademy
+link = https://github.com/lakimancic/cyberionacademy
+date = July 2025 - August 2025
+technologies = [ C# ; ASP.NET ; TypeScript ; React ]
+text = A community-driven platform where users enhance their cybersecurity skills through interactive challenges, lessons, and quizzes. Users can track their progress, compete on leaderboards, and receive personalized recommendations. The platform includes dedicated Docker instances for hands-on challenge environments and direct support communication.
+
+images = [
+    assets/projects/gostreetball/pic01.png
+    assets/projects/gostreetball/pic02.png
+    assets/projects/gostreetball/pic03.png
+    assets/projects/gostreetball/pic04.png
+    assets/projects/gostreetball/pic05.png
+]
+title = GoStreetBall
+link = https://github.com/lakimancic/gostreetball
+date = September 2025
+technologies = [ Kotlin ; Android ; JetpackCompose ; Firebase ]
+text = A mobile application that connects basketball enthusiasts with local courts and players. Users can discover nearby courts, navigate to them, and organize real-life basketball games with other players in the area.

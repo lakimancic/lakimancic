@@ -1,0 +1,53 @@
+---
+import Layout from "../layouts/Layout.astro";
+import SkillGroup from "../components/SkillGroup.astro";
+import { skillGroups } from "../data/skills";
+import { LuLanguages } from "react-icons/lu";
+---
+
+<Layout title="Skills | Lazar Mančić">
+  <div class="max-w-[1600px] mx-auto px-4 sm:px-6 md:px-10 lg:px-16 xl:px-24 2xl:px-32 pt-32 md:pt-40 pb-8">
+    <header class="mb-10 md:mb-14">
+      <p class="mb-4 text-sm font-medium uppercase tracking-wider text-gray-400">
+        Skills &amp; experience
+      </p>
+      <h1 class="max-w-3xl text-4xl sm:text-5xl xl:text-6xl font-bold tracking-tight leading-[1.1] text-white">
+        What I work with.
+        <br />
+        <span class="text-transparent bg-clip-text bg-linear-to-r from-electric via-blue-400 to-cyan-300">
+          What I build on.
+        </span>
+      </h1>
+      <p class="mt-6 max-w-2xl text-base leading-7 text-gray-400">
+        My background brings together software development, computer science,
+        and security. These are the languages, concepts, and tools I’ve worked
+        with through my studies, projects, and competitions.
+      </p>
+      <nav aria-label="Skill categories" class="mt-8 flex flex-wrap gap-2">
+        {
+          skillGroups.map((group) => (
+            <a
+              href={`#${group.id}`}
+              class="rounded-full border border-white/10 px-4 py-2 text-xs font-medium text-gray-400 transition-colors hover:border-electric/50 hover:bg-electric/10 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-400"
+            >
+              {group.title}
+            </a>
+          ))
+        }
+      </nav>
+    </header>
+
+    {skillGroups.map((group) => <SkillGroup group={group} />)}
+
+    <section aria-labelledby="languages-heading" class="flex flex-col gap-5 border-t border-white/10 py-8 sm:flex-row sm:items-center sm:justify-between">
+      <h2 id="languages-heading" class="flex items-center gap-3 text-lg font-semibold text-white">
+        <LuLanguages className="size-5 text-blue-400" aria-hidden="true" />
+        Languages I speak
+      </h2>
+      <ul class="flex flex-wrap items-center gap-x-8 gap-y-3 text-sm text-gray-300">
+        <li>Serbian <span class="ml-2 text-gray-500">Native</span></li>
+        <li>English</li>
+      </ul>
+    </section>
+  </div>
+</Layout>

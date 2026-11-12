@@ -1,0 +1,26 @@
+---
+import Layout from "../layouts/Layout.astro";
+import ExperienceItem from "../components/ExperienceItem.astro";
+import { experiences } from "../data/experiences";
+---
+
+<Layout title="Experience | Lazar Mančić">
+  <div class="min-h-[80vh] max-w-[1600px] mx-auto px-4 sm:px-6 md:px-10 lg:px-16 xl:px-24 2xl:px-32 pt-32 md:pt-40 pb-12">
+    <header class="mb-8 md:mb-10">
+      <p class="mb-4 text-sm font-medium uppercase tracking-wider text-gray-400">
+        Experience
+      </p>
+      <h1 class="text-4xl sm:text-5xl xl:text-6xl font-bold tracking-tight leading-[1.1] text-white">
+        Professional
+        <br />
+        <span class="text-transparent bg-clip-text bg-linear-to-r from-electric via-blue-400 to-cyan-300">
+          experience.
+        </span>
+      </h1>
+    </header>
+
+    <section aria-label="Work experience" class="grid w-full gap-6 pt-2">
+      {experiences.map((experience) => <ExperienceItem experience={experience} />)}
+    </section>
+  </div>
+</Layout>

@@ -1,0 +1,40 @@
+---
+import "../styles/global.css";
+import Background from "../components/Background.astro";
+import BlogBackground from "../components/BlogBackground.astro";
+import Header from "../components/Header.astro";
+import BlogHeader from "../components/BlogHeader.astro";
+import Footer from "../components/Footer.astro";
+
+interface Props {
+  title?: string;
+}
+
+const { title = "Lazar Mančić | Portfolio" } = Astro.props;
+
+const path = Astro.url.pathname;
+const isBlog = path.startsWith("/blog");
+const blogColor = isBlog
+  ? "selection:bg-amber-500/30"
+  : "selection:bg-electric/30";
+---
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+  </head>
+  <body class="bg-[#010102] text-white antialiased">
+    <main
+      class={`min-h-screen bg-[#010102] ${blogColor} selection:text-white overflow-x-hidden relative`}
+    >
+      {isBlog ? <BlogBackground /> : <Background />}
+      {isBlog ? <BlogHeader /> : <Header />}
+      <div class="relative z-10">
+        <slot />
+        <Footer />
+      </div>
+    </main>
+  </body>
+</html>

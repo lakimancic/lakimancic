@@ -1,0 +1,72 @@
+---
+import MobileMenu from "./MobileMenu.astro";
+import HomeIcon from "@mui/icons-material/HomeTwoTone";
+import TrophyIcon from "@mui/icons-material/EmojiEventsTwoTone";
+import EngineerIcon from "@mui/icons-material/EngineeringTwoTone";
+import WorkIcon from "@mui/icons-material/WorkTwoTone";
+import HandymanIcon from "@mui/icons-material/HandymanTwoTone";
+
+const path = Astro.url.pathname;
+
+const LINKS = [
+  {
+    label: "ABOUT",
+    icon: HomeIcon,
+    link: "/",
+  },
+  {
+    label: "SKILLS",
+    icon: EngineerIcon,
+    link: "/skills",
+  },
+  {
+    label: "ACCOMPLISHMENTS",
+    icon: TrophyIcon,
+    link: "/accomplishments",
+  },
+  {
+    label: "EXPERIENCE",
+    icon: WorkIcon,
+    link: "/experience",
+  },
+  {
+    label: "PROJECTS",
+    icon: HandymanIcon,
+    link: "/projects",
+  },
+];
+---
+
+<header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4 md:py-6 bg-transparent flex justify-center">
+  <div class="hidden md:flex gap-6 lg:gap-10 text-sm font-medium text-gray-400">
+    {LINKS.map((item) => {
+      const Icon = item.icon;
+      return (
+        <a
+          href={item.link}
+          class={`hover:text-white ${path === item.link ? "text-white" : ""} transition-colors relative group uppercase tracking-widest text-xs flex items-center gap-2`}
+        >
+          <Icon />
+          {item.label}
+          <span class="absolute -bottom-2 left-0 w-0 h-0.5 bg-electric transition-all duration-300 group-hover:w-full" />
+        </a>
+      );
+    })}
+  </div>
+  <MobileMenu>
+    {LINKS.map((item) => {
+      const Icon = item.icon;
+      return (
+        <a
+          href={item.link}
+          aria-current={path === item.link ? "page" : undefined}
+          class={`hover:text-white ${path === item.link ? "text-white" : ""} transition-colors relative group uppercase tracking-widest text-xs flex items-center gap-2 py-2`}
+        >
+          <Icon />
+          {item.label}
+          <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-electric transition-all duration-300 group-hover:w-full" />
+        </a>
+      );
+    })}
+  </MobileMenu>
+</header>

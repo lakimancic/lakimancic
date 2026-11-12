@@ -1,0 +1,15 @@
+---
+const path = Astro.url.pathname;
+const isBlog = path.startsWith("/blog");
+---
+
+<footer
+  class="mt-16 mb-8 text-gray-600 text-sm font-light border-t border-white/5 pt-8"
+>
+  <div class="flex justify-center items-center">
+    <p>
+      © {new Date().getFullYear()}
+      {isBlog ? " Manjaro" : " Lazar Mančić"}. All rights reserved.
+    </p>
+  </div>
+</footer>

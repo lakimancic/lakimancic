@@ -1,0 +1,150 @@
+Title: European Cyber Security Challenge
+Desc: Participated as part of Team Serbia
+Date: October 2026
+Place: Bochum, Germany
+
+(translate this)
+Title: Nagrada "Bratislav Milovanovic"
+Desc: za ostvarene izuzetne rezultate tokom skolovanja kojima se promovisu najvise ljudske vrednosti u oblasti nauke, tehnologije i obrazovanja (feel free to shorten it without losing info)
+Date: September 2026
+Place: Bochum, Germany
+
+(translate this)
+Title: Stipendija "Dositeja"
+Desc: Stipendija najboljim studentima zavrsnih godina studija
+Date: Februar 2026 - October 2026
+Place: Belgrade, Serbia
+
+(translate this)
+Title: Povelja za najboljeg studenta (keep in mind povelja is not just award)
+Desc: Dodeljeno za 3. godinu na modulu Racunarstvo i informatika
+Date: December 2025
+Place: Nis, Serbia
+
+Title: European Cyber Security Challenge
+Desc: Participated as part of Team Serbia
+Date: October 2025
+Place: Warsaw, Poland
+
+Title: Serbian Cyber Security Challenge
+Desc: 1st Prize as part of team "ime tima" (Team Captain)
+Date: May 2025
+Place: Belgrade, Serbia
+
+(translate this)
+Title: Stipendija za izuzetno nadarene studente
+Desc: Stipendija ministarstva prosvete Republike Srbije
+Date: Januar 2025 - June 2025
+Place: Belgrade, Serbia
+
+(translate this)
+Title: Povelja za najboljeg studenta (keep in mind povelja is not just award)
+Desc: Dodeljeno za 2. godinu na modulu Racunarstvo i informatika
+Date: November 2024
+Place: Nis, Serbia
+
+Title: European Cyber Security Challenge
+Desc: Participated as part of Team Serbia
+Date: October 2024
+Place: Turin, Italy
+
+Title: Serbian Cyber Security Challenge
+Desc: 3rd Prize as part of team "0x00" (Team Captain)
+Date: May 2024
+Place: Belgrade, Serbia
+
+(translate this)
+Title: Stipendija za izuzetno nadarene studente
+Desc: Stipendija ministarstva prosvete Republike Srbije
+Date: Januar 2024 - June 2024
+Place: Belgrade, Serbia
+
+(translate this)
+Title: Povelja za najboljeg studenta (keep in mind povelja is not just award)
+Desc: Dodeljeno za 1. godinu studija
+Date: November 2023
+Place: Nis, Serbia
+
+Title: European Cyber Security Challenge
+Desc: 2nd Prize (Guest Teams) as part of Team Serbia
+Date: October 2023
+Place: Hamar, Norway
+
+Title: Elektrijada - Electrical engineering students' event
+Desc:
+- 1st Prize as part of team - Mathematics 1
+- 2nd Prize as part of team - Algorithms & Data Structures
+- 3rd Prize as part of team - Informatics
+Date: May 2023
+Place: Ohrid, North Macedonia
+
+(translate this)
+Title: Stipendija za izuzetno nadarene studente
+Desc: Stipendija ministarstva prosvete Republike Srbije
+Date: Januar 2023 - June 2023
+Place: Belgrade, Serbia
+
+Title: IEEESTEC 15th Student projects conference
+Desc: Academician Ninoslav Stojadinović award for the best paper
+Date: November 2022
+Place: Niš, Serbia
+
+Title: SICEF Hackathon #8
+Desc: 1st Prize as part of team "FizzBuzz"
+Date: November 2022
+Place: Niš, Serbia
+
+Title: Serbian Olympiad in Informatics
+Desc: Participated
+Date: June 2022
+Place: Belgrade, Serbia
+
+Title: National Competition in Programming
+Desc: 1st Prize
+Date: May 2022
+Place: Belgrade, Serbia
+
+Title: National Competition in Informatics
+Desc: 2nd Prize (B Category)
+Date: April 2022
+Place: Belgrade, Serbia
+
+Title: IEEESTEC 14th Student projects conference
+Desc: 2nd Prize as part of team in the category of "The Best Practical Realization"
+Date: November 2021
+Place: Nis, Serbia
+
+Title: DressCode Halloween Hackathon
+Desc: 1st Prize (Individual)
+Date: October 2021
+Place: online
+
+Title: Serbian Olympiad in Informatics
+Desc: Participated
+Date: May 2021
+Place: Belgrade, Serbia
+
+Title: National Competition in Informatics
+Desc: 2nd Prize (B Category)
+Date: May 2021
+Place: Belgrade, Serbia
+
+Title: Europe and Me Project
+Desc: 1st Prize (Team Leader)
+Date: February 2021
+Place: online, Serbia
+
+Title: National Competition in Informatics
+Desc: Participated
+Date: July 2020
+Place: online, Serbia
+
+Title: National Competition in Programming
+Desc: Participated
+Date: May 2019
+Place: Belgrade, Serbia
+
+Title: National Competition in Informatics
+Desc: Participated
+Date: April 2019
+Place: Belgrade, Serbia

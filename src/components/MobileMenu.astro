@@ -1,0 +1,65 @@
+<details class="group/mobile mx-4 w-full md:hidden" data-mobile-menu>
+  <summary
+    class="ml-auto flex size-11 cursor-pointer list-none items-center justify-center text-gray-400 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white [&::-webkit-details-marker]:hidden"
+  >
+    <span class="sr-only">Navigation menu</span>
+    <svg
+      class="size-6 group-open/mobile:hidden"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      aria-hidden="true"
+    >
+      <path d="M4 6h16M4 12h16M4 18h16" />
+    </svg>
+    <svg
+      class="hidden size-6 group-open/mobile:block"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      aria-hidden="true"
+    >
+      <path d="m6 6 12 12M6 18 18 6" />
+    </svg>
+  </summary>
+  <nav
+    aria-label="Mobile navigation"
+    class="absolute inset-x-4 top-full grid max-h-[calc(100dvh-6rem)] gap-6 overflow-y-auto rounded-lg border border-white/5 bg-[#010102]/95 p-6 text-sm font-medium text-gray-400 backdrop-blur-md"
+  >
+    <slot />
+  </nav>
+</details>
+
+<script>
+  document.addEventListener("click", (event) => {
+    if (!(event.target instanceof Node)) return;
+    const target = event.target;
+
+    document.querySelectorAll<HTMLDetailsElement>("details[data-mobile-menu][open]")
+      .forEach((menu) => {
+        if (!menu.contains(target) || (target instanceof Element && target.closest("a"))) {
+          menu.open = false;
+        }
+      });
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape") return;
+
+    document.querySelectorAll<HTMLDetailsElement>("details[data-mobile-menu][open]")
+      .forEach((menu) => {
+        menu.open = false;
+        menu.querySelector("summary")?.focus();
+      });
+  });
+
+  window.matchMedia("(min-width: 48rem)").addEventListener("change", (event) => {
+    if (!event.matches) return;
+    document.querySelectorAll<HTMLDetailsElement>("details[data-mobile-menu][open]")
+      .forEach((menu) => { menu.open = false; });
+  });
+</script>
